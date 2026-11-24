@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма запису на консультацію">
+  <title>Запис на консультацію</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a class="logo" href="/">
+        <img class="header-logo" src="assets/logo_1.svg" alt="Лапка Допомоги — на головну">
+      </a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <div class="header-action">
+        <a class="btn btn-primary" href="#appointment">Записатися</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="appointment-section" id="appointment" aria-labelledby="appointment-title">
+      <div class="container appointment-container">
+        <div class="appointment-info">
+          <span class="sub-label">ШВИДКИЙ ЗВ’ЯЗОК</span>
+          <h1 class="section-title" id="appointment-title">Запишіться на консультацію</h1>
+          <p class="appointment-desc">Залиште свої дані, і адміністратор зв’яжеться з вами для уточнення зручного часу.</p>
+          <p class="appointment-note">Поля позначені <span class="required-mark" aria-hidden="true">*</span>, є обов’язковими.</p>
+        </div>
+
+        <form class="appointment-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="field-label" for="name">Ім’я <span class="required-mark" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" aria-invalid="false">
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="field-label" for="pet-name">Ім’я домашнього улюбленця <span class="required-mark" aria-hidden="true">*</span></label>
+              <input type="text" id="pet-name" name="petName" required autocomplete="off" aria-invalid="false">
+              <span class="field-error" id="pet-name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="field-label" for="email">Електронна пошта <span class="required-mark" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" aria-invalid="false">
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="field-label" id="service-label" for="service-button">Тип послуги <span class="required-mark" aria-hidden="true">*</span></label>
+              <select class="native-select" id="service" name="service" required tabindex="-1" aria-hidden="true" aria-invalid="false" hidden>
+                <option value="" selected disabled>Оберіть послугу</option>
+                <option value="consultation">Консультація</option>
+                <option value="vaccination">Вакцинація</option>
+                <option value="diagnostics">Діагностика</option>
+                <option value="surgery">Хірургія</option>
+              </select>
+              <div class="custom-select">
+                <button class="custom-select-button" id="service-button" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="service-options" aria-labelledby="service-label service-value" aria-required="true" aria-invalid="false">
+                  <span class="custom-select-value" id="service-value">Оберіть послугу</span>
+                </button>
+                <ul class="custom-select-options" id="service-options" role="listbox" aria-labelledby="service-label" hidden></ul>
+              </div>
+              <span class="field-error" id="service-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="field-label" for="phone">Телефон <span class="required-mark" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" inputmode="tel" placeholder="+380501234567" aria-invalid="false" aria-describedby="phone-hint">
+              <span class="field-hint" id="phone-hint">Формат: +380XXXXXXXXX</span>
+              <span class="field-progress" id="phone-progress" aria-hidden="true"></span>
+              <span class="field-error phone-error" id="phone-error" aria-live="off"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="field-label" for="message">Повідомлення <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="4" required aria-invalid="false"></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <div class="consent-field">
+              <input type="checkbox" id="consent" name="consent" required aria-required="true" aria-invalid="false">
+              <label for="consent">
+                Я погоджуюся з <a href="/privacy" target="_blank" rel="noopener noreferrer">політикою конфіденційності<span class="sr-only"> (відкриється у новій вкладці)</span></a>
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+            </div>
+            <span class="field-error consent-error" id="consent-error" aria-live="polite"></span>
+
+            <button class="btn btn-primary btn-full submit-button" type="submit">Надіслати</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-bottom">
+      <p>© 2026 MediaMed</p>
+    </div>
+  </footer>
+
+  <div
+    id="success-modal"
+    class="success-modal"
+    hidden
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="success-modal-title"
+    aria-describedby="success-modal-description"
+  >
+    <div class="success-modal-backdrop" data-modal-backdrop></div>
+
+    <div class="success-modal-panel">
+      <div class="success-modal-icon" aria-hidden="true">
+        ✓
+      </div>
+      <span class="sub-label">ДЕМО-РЕЖИМ</span>
+      <h2 id="success-modal-title" class="success-modal-title">
+        Заявку прийнято!
+      </h2>
+      <p id="success-modal-description" class="success-modal-description">
+        Форма пройшла перевірку. Це демонстрація: дані не передаються на сервер.
+      </p>
+      <button
+        id="close-success-modal"
+        type="button"
+        class="btn btn-primary btn-full success-modal-close"
+      >
+        Закрити
+      </button>
+    </div>
+  </div>
+
+  <script src="assets/js/validation.js"></script>
+</body>
+</html>
