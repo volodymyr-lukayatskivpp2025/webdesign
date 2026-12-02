@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Опис сторінки покращує її представлення у пошуковій видачі. -->
+    <title>Лендинг вет-клініки Лапка Допомоги</title>
+    <meta name="description" content="Ветеринарна клініка «Лапка Допомоги»: цілодобова допомога, консультації, вакцинація, діагностика та прозорі ціни.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                50: '#f0fdfa',
+                100: '#ccfbf1',
+                400: '#2dd4bf',
+                500: '#14b8a6',
+                600: '#0d9488',
+                700: '#0f766e',
+                800: '#115e59',
+                900: '#134e4a',
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Swiper 11 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Fancybox 5 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Пагінація Swiper — фірмові кольори */
+      .reviews-swiper .swiper-pagination-bullet {
+        width: 10px;
+        height: 10px;
+        background-color: #cbd5e1;
+        opacity: 1;
+        transition: all 0.25s ease;
+      }
+      .reviews-swiper .swiper-pagination-bullet-active {
+        background-color: #0d9488;
+        width: 28px;
+        border-radius: 6px;
+      }
+      /* Стрілки навігації */
+      .reviews-swiper .swiper-button-prev,
+      .reviews-swiper .swiper-button-next {
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        background-color: #ffffff;
+        box-shadow: 0 4px 14px rgba(15, 118, 110, 0.15);
+        color: #0f766e;
+        transition: all 0.25s ease;
+      }
+      .reviews-swiper .swiper-button-prev:hover,
+      .reviews-swiper .swiper-button-next:hover {
+        background-color: #0d9488;
+        color: #ffffff;
+      }
+      .reviews-swiper .swiper-button-prev::after,
+      .reviews-swiper .swiper-button-next::after {
+        font-size: 18px;
+        font-weight: 700;
+      }
+      /* Заблокована стрілка */
+      .reviews-swiper .swiper-button-disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      .reviews-swiper .swiper-button-disabled:hover {
+        background-color: #ffffff;
+        color: #0f766e;
+      }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка (Header) -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <img class="header-logo" src="assets/images/logo_1.svg" alt="Лапка Допомоги">
+            </div>
+            <nav class="main-nav" aria-label="Основна навігація">
+                <a href="#services">Послуги</a>
+                <a href="#calculator">Калькулятор ціни</a>
+                <a href="#location">Контакти</a>
+            </nav>
+            <div class="header-action">
+                <a href="#" class="btn btn-primary">Записатися на прийом</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Головна секція (Hero Section) -->
+    <main>
+    <section class="hero-section" aria-labelledby="page-title">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <!-- Підключення бібліотеки Typed.js, якщо ще не підключена -->
+            <h1 class="hero-title" id="page-title">
+                Ветеринарна клініка «Лапка Допомоги»: <span id="typed-text"></span>
+            </h1>
+                <p class="hero-description">
+                    Кваліфіковані лікарі, сучасне обладнання та повна прозорість: розрахуйте вартість прийому або процедури за 30 секунд без прихованих платежів.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-accent">Розрахувати вартість прийому</a>
+                    <a href="#" class="btn btn-primary">Записатися на прийом</a>
+                </div>
+                <aside class="hero-contact-card" aria-label="Терміновий контакт">
+                    <div class="status-indicator">Відкрито 24/7</div>
+                    <div class="phone-label">Потрібна термінова допомога? Зателефонуйте спочатку:</div>
+                    <div class="phone-number">+1 (202) 555-0148</div>
+                    <div class="phone-note">Приклад телефону · цілодобово, без вихідних</div>
+                </aside>
+            </div>
+            <div class="hero-media">
+                <video class="hero-background-video" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+                    <source data-src="assets/images/bgvideo.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Послуги (Services) -->
+    <section class="services-section" id="services" aria-labelledby="services-title">
+        <div class="container">
+            <div class="sub-label">НАШІ ПОСЛУГИ</div>
+            <h2 class="section-title" id="services-title">Що ми лікуємо</h2>
+            <div class="section-subtitle">Від планового огляду до складної діагностики — ми готові допомогти вашому улюбленцю на кожному кроці.</div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-heading">
+                        <img class="service-icon" src="assets/images/icon-service%201.svg" alt="">
+                        <h3 class="service-title">Консультація</h3>
+                    </div>
+                    <p class="service-subtitle">Перший крок до спокою</p>
+                    <div class="service-text">Огляд улюбленця та зрозумілий план подальшого догляду.</div>
+                    <a href="#" class="btn btn-primary">Записатися на прийом</a>
+                </article>
+                <article class="service-card">
+                    <div class="service-heading">
+                        <img class="service-icon" src="assets/images/icon-service%201.svg" alt="">
+                        <h3 class="service-title">Вакцинація</h3>
+                    </div>
+                    <p class="service-subtitle">Захист, який діє роками</p>
+                    <div class="service-text">Підберемо схему вакцинації відповідно до віку та способу життя тварини.</div>
+                    <a href="#" class="btn btn-primary">Записатися на прийом</a>
+                </article>
+                <article class="service-card">
+                    <div class="service-heading">
+                        <img class="service-icon" src="assets/images/icon-service%201.svg" alt="">
+                        <h3 class="service-title">Діагностика</h3>
+                    </div>
+                    <p class="service-subtitle">Точна відповідь, а не здогадки</p>
+                    <div class="service-text">Сучасне обладнання для швидкої та точної постановки діагнозу.</div>
+                    <a href="#" class="btn btn-primary">Записатися на прийом</a>
+                </article>
+                <article class="service-card">
+                    <div class="service-heading">
+                        <img class="service-icon" src="assets/images/icon-service%201.svg" alt="">
+                        <h3 class="service-title">Хірургія</h3>
+                    </div>
+                    <p class="service-subtitle">Надійна допомога у складних випадках</p>
+                    <div class="service-text">Кваліфіковані хірурги та сучасна операційна для безпечного лікування.</div>
+                    <a href="#" class="btn btn-primary">Дізнатися більше</a>
+                </article>
+            </div>
+
+            <div class="center-link">
+                <a href="#">Усі послуги &rarr;</a>
+            </div>
+        </div>
+    </section>
+     
+    <!-- ================= ВІДГУКИ ================= -->
+      <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8" aria-labelledby="reviews-title">
+        <!-- Заголовок секції -->
+        <div class="mb-10 text-center">
+          <span class="text-sm font-semibold uppercase tracking-widest text-brand-600">
+            Ветклініка «Лапка Допомоги»
+          </span>
+          <h2 id="reviews-title" class="mt-2 text-3xl font-extrabold text-slate-900 sm:text-4xl">
+            Відгуки наших клієнтів
+          </h2>
+          <p class="mx-auto mt-3 max-w-2xl text-lg text-slate-500">
+            Понад 12 000 власників довіряють нам здоров'я своїх улюбленців. Ось що вони кажуть.
+          </p>
+        </div>
+
+        <div class="relative">
+          <div class="swiper reviews-swiper" role="region" aria-label="Слайдер відгуків клієнтів" aria-roledescription="карусель">
+            <!-- Обгортка слайдів -->
+            <div class="swiper-wrapper" aria-live="polite">
+              <!-- Слайд 1 -->
+              <div class="swiper-slide h-auto pb-2" role="group" aria-roledescription="слайд" aria-label="1 з 6">
+                <article class="flex h-full flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+                  <div class="flex items-center gap-1 text-amber-400" aria-label="Оцінка: 5 з 5 зірок" role="img">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                  </div>
+                  <blockquote class="mt-4 flex-1 text-slate-600 leading-relaxed">
+                    «Привели кота з гострим циститом — прийняли без запису, зробили УЗІ та призначили лікування того ж вечора. Барсик уже за два дні бігав, ніби нічого не сталося»
+                  </blockquote>
+                  <footer class="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop&crop=faces" alt="Аватар Марини Ковальової" loading="lazy" class="h-12 w-12 rounded-full object-cover ring-2 ring-brand-100" />
+                    <div>
+                      <p class="font-semibold text-slate-900">Марина Ковальова</p>
+                      <p class="text-sm text-slate-400">Клієнтка з 2021 року</p>
+                    </div>
+                  </footer>
+                </article>
+              </div>
+
+              <!-- Слайд 2 -->
+              <div class="swiper-slide h-auto pb-2" role="group" aria-roledescription="слайд" aria-label="2 з 6">
+                <article class="flex h-full flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+                  <div class="flex items-center gap-1 text-amber-400" aria-label="Оцінка: 5 з 5 зірок" role="img">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                  </div>
+                  <blockquote class="mt-4 flex-1 text-slate-600 leading-relaxed">
+                    «Стерилізували нашого собаку. Лікар детально розповів про відновлення, а на третій день сам подзвонив і запитав про самопочуття Ніки. Такий сервіс багато чого вартий»
+                  </blockquote>
+                  <footer class="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&crop=faces" alt="Аватар Дмитра Соколова" loading="lazy" class="h-12 w-12 rounded-full object-cover ring-2 ring-brand-100" />
+                    <div>
+                      <p class="font-semibold text-slate-900">Дмитро Соколов</p>
+                      <p class="text-sm text-slate-400">Клієнт з 2022 року</p>
+                    </div>
+                  </footer>
+                </article>
+              </div>
+
+              <!-- Слайд 3 -->
+              <div class="swiper-slide h-auto pb-2" role="group" aria-roledescription="слайд" aria-label="3 з 6">
+                <article class="flex h-full flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+                  <div class="flex items-center gap-1 text-amber-400" aria-label="Оцінка: 5 з 5 зірок" role="img">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                  </div>
+                  <blockquote class="mt-4 flex-1 text-slate-600 leading-relaxed">
+                    «Кролик перестав їсти — виявилися проблеми з зубами. Доктор Анна провела підточування та дала детальну пам'ятку щодо харчування. Все швидко, акуратно й без стресу для улюбленця»
+                  </blockquote>
+                  <footer class="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&h=96&fit=crop&crop=faces" alt="Аватар Ольги Романової" loading="lazy" class="h-12 w-12 rounded-full object-cover ring-2 ring-brand-100" />
+                    <div>
+                      <p class="font-semibold text-slate-900">Ольга Романова</p>
+                      <p class="text-sm text-slate-400">Клієнтка з 2023 року</p>
+                    </div>
+                  </footer>
+                </article>
+              </div>
+
+              <!-- Слайд 4 -->
+              <div class="swiper-slide h-auto pb-2" role="group" aria-roledescription="слайд" aria-label="4 з 6">
+                <article class="flex h-full flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+                  <div class="flex items-center gap-1 text-amber-400" aria-label="Оцінка: 5 з 5 зірок" role="img">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                  </div>
+                  <blockquote class="mt-4 flex-1 text-slate-600 leading-relaxed">
+                    «Ходимо сюди на щорічні щеплення та чіпінування вже чотири роки. Зручний онлайн-розпис, нагадування в месенджері й дуже спокійна атмосфера — пес заходить без страху»
+                  </blockquote>
+                  <footer class="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&h=96&fit=crop&crop=faces" alt="Аватар Андрія Мельника" loading="lazy" class="h-12 w-12 rounded-full object-cover ring-2 ring-brand-100" />
+                    <div>
+                      <p class="font-semibold text-slate-900">Андрій Мельник</p>
+                      <p class="text-sm text-slate-400">Клієнт з 2020 року</p>
+                    </div>
+                  </footer>
+                </article>
+              </div>
+
+              <!-- Слайд 5 -->
+              <div class="swiper-slide h-auto pb-2" role="group" aria-roledescription="слайд" aria-label="5 з 6">
+                <article class="flex h-full flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+                  <div class="flex items-center gap-1 text-amber-400" aria-label="Оцінка: 5 з 5 зірок" role="img">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                  </div>
+                  <blockquote class="mt-4 flex-1 text-slate-600 leading-relaxed">
+                    «Нашого літнього пса лікували від артрозу: підібрали терапію та дієту, тепер він знову гуляє по годині. Ціни прозорі, вартість завжди називають до процедур»
+                  </blockquote>
+                  <footer class="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=96&h=96&fit=crop&crop=faces" alt="Аватар Наталії Гриценко" loading="lazy" class="h-12 w-12 rounded-full object-cover ring-2 ring-brand-100" />
+                    <div>
+                      <p class="font-semibold text-slate-900">Наталія Гриценко</p>
+                      <p class="text-sm text-slate-400">Клієнтка з 2021 року</p>
+                    </div>
+                  </footer>
+                </article>
+              </div>
+
+              <!-- Слайд 6 -->
+              <div class="swiper-slide h-auto pb-2" role="group" aria-roledescription="слайд" aria-label="6 з 6">
+                <article class="flex h-full flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+                  <div class="flex items-center gap-1 text-amber-400" aria-label="Оцінка: 5 з 5 зірок" role="img">
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93c.3-.92 1.6-.92 1.9 0l1.29 3.96a1 1 0 00.95.69h4.16c.97 0 1.37 1.24.59 1.81l-3.37 2.45a1 1 0 00-.36 1.12l1.28 3.95c.3.93-.75 1.7-1.54 1.13l-3.36-2.44a1 1 0 00-1.18 0l-3.36 2.44c-.79.57-1.84-.2-1.54-1.13l1.28-3.95a1 1 0 00-.36-1.12L2.06 9.39c-.78-.57-.38-1.81.6-1.81h4.15a1 1 0 00.95-.69l1.29-3.96z"/></svg>
+                  </div>
+                  <blockquote class="mt-4 flex-1 text-slate-600 leading-relaxed">
+                    «Викликали лікаря додому — папуга линяв і відмовлявся від їжі. Спеціаліст приїхав з усім обладнанням, оглянув прямо в клітці та все пояснив. Зручно й дбайливо»
+                  </blockquote>
+                  <footer class="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=96&h=96&fit=crop&crop=faces" alt="Аватар Сергія Литвина" loading="lazy" class="h-12 w-12 rounded-full object-cover ring-2 ring-brand-100" />
+                    <div>
+                      <p class="font-semibold text-slate-900">Сергій Литвин</p>
+                      <p class="text-sm text-slate-400">Клієнт з 2022 року</p>
+                    </div>
+                  </footer>
+                </article>
+              </div>
+            </div>
+
+            <!-- Пагінація (буллети) -->
+            <div class="swiper-pagination relative mt-8 !static" role="navigation" aria-label="Навігація зі слайдами"></div>
+          </div>
+
+          <!-- Стрілки навігації (винесені за межі overflow) -->
+          <button type="button" class="reviews-prev swiper-button-prev !static !absolute -left-2 top-1/2 -translate-y-1/2 lg:-left-6" aria-label="Попередній відгук"></button>
+          <button type="button" class="reviews-next swiper-button-next !static !absolute -right-2 top-1/2 -translate-y-1/2 lg:-right-6" aria-label="Наступний відгук"></button>
+        </div>
+      </section>
+
+      <!-- ================= НАША КОМАНДА ================= -->
+      <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8" aria-labelledby="team-title">
+        <!-- Заголовок секції -->
+        <div class="mb-10 text-center">
+          <span class="text-sm font-semibold uppercase tracking-widest text-brand-600">
+            Ветклініка «Лапка Допомоги»
+          </span>
+          <h2 id="team-title" class="mt-2 text-3xl font-extrabold text-slate-900 sm:text-4xl">
+            Наша команда
+          </h2>
+          <p class="mx-auto mt-3 max-w-2xl text-lg text-slate-500">
+            Справжні професіонали, які люблять тварин так само щиро, як і ви.
+          </p>
+        </div>
+
+        <!-- Сітка лікарів -->
+        <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Картка 1 -->
+          <article class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+            <a
+              href="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=1200&q=80"
+              data-fancybox="team-gallery"
+              data-caption="Д-р Олена Ковальчук — Головний лікар, терапевт. Стаж 12 років"
+              class="group block cursor-zoom-in overflow-hidden"
+              aria-label="Д-р Олена Ковальчук — Головний лікар, терапевт. Стаж 12 років. Збільшити фото"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600&h=700&fit=crop&q=80"
+                alt="Д-р Олена Ковальчук з пацієнтом"
+                loading="lazy"
+                class="aspect-[6/7] w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </a>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Д-р Олена Ковальчук</h3>
+              <p class="mt-1 text-sm font-semibold text-blue-600">Головний лікар, терапевт</p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-500">
+                Діагностика та лікування собак і котів. Веде складні випадки та виїзні прийоми.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 2 -->
+          <article class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+            <a
+              href="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&q=80"
+              data-fancybox="team-gallery"
+              data-caption="Д-р Андрій Мельник — Хірург. Стаж 9 років"
+              class="group block cursor-zoom-in overflow-hidden"
+              aria-label="Д-р Андрій Мельник — Хірург. Стаж 9 років. Збільшити фото"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=700&fit=crop&q=80"
+                alt="Д-р Андрій Мельник під час операції"
+                loading="lazy"
+                class="aspect-[6/7] w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </a>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Д-р Андрій Мельник</h3>
+              <p class="mt-1 text-sm font-semibold text-blue-600">Хірург</p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-500">
+                М'якотканинна та ортопедична хірургія, лапароскопія. Провів понад 2000 операцій.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 3 -->
+          <article class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+            <a
+              href="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1200&q=80"
+              data-fancybox="team-gallery"
+              data-caption="Д-р Марина Ковальова — Лікар-дерматолог. Стаж 7 років"
+              class="group block cursor-zoom-in overflow-hidden"
+              aria-label="Д-р Марина Ковальова — Лікар-дерматолог. Стаж 7 років. Збільшити фото"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=700&fit=crop&q=80"
+                alt="Д-р Марина Ковальова на прийомі"
+                loading="lazy"
+                class="aspect-[6/7] w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </a>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Д-р Марина Ковальова</h3>
+              <p class="mt-1 text-sm font-semibold text-blue-600">Лікар-дерматолог</p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-500">
+                Алергії, шкідники, харчова непереносимість. Допомагає навіть найскладнішим пацієнтам.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 4 -->
+          <article class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-slate-100 transition hover:shadow-md">
+            <a
+              href="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1200&q=80"
+              data-fancybox="team-gallery"
+              data-caption="Д-р Сергій Литвин — Лікар-рентгенолог. Стаж 10 років"
+              class="group block cursor-zoom-in overflow-hidden"
+              aria-label="Д-р Сергій Литвин — Лікар-рентгенолог. Стаж 10 років. Збільшити фото"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&h=700&fit=crop&q=80"
+                alt="Д-р Сергій Литвин на прийомі"
+                loading="lazy"
+                class="aspect-[6/7] w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </a>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Д-р Сергій Литвин</h3>
+              <p class="mt-1 text-sm font-semibold text-blue-600">Лікар-рентгенолог</p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-500">
+                УЗД, рентген та томографія. Швидко знаходить причину навіть незрозумілих симптомів.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // Ініціалізація Fancybox для галереї команди
+        Fancybox.bind('[data-fancybox="team-gallery"]', {
+          // Плавний ефект переходу між зображеннями
+          transition: 'fade',
+          // Зум зображень
+          zoom: true,
+          maxScale: 3,
+        });
+      });
+    </script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        new Swiper('.reviews-swiper', {
+          // Основні налаштування
+          slidesPerView: 1,
+          spaceBetween: 24,
+          loop: true,
+          grabCursor: true,
+          speed: 500,
+
+          // Автоматична прокрутка кожні 3.5 секунди,
+          // пауза при наведенні миші
+          autoplay: {
+            delay: 3500,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+          },
+
+          // Клавіатура та доступність (a11y)
+          keyboard: { enabled: true },
+          a11y: {
+            enabled: true,
+            prevSlideMessage: 'Попередній відгук',
+            nextSlideMessage: 'Наступний відгук',
+          },
+
+          // Навігація стрілками
+          navigation: {
+            nextEl: '.reviews-next',
+            prevEl: '.reviews-prev',
+          },
+
+          // Клікабельна пагінація
+          pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+            dynamicBullets: true,
+          },
+
+          // Адаптивні брейкпоінти:
+          // мобільні — 1 слайд, планшети (>=640px) — 2, десктопи (>=1024px) — 3
+          breakpoints: {
+            640: { slidesPerView: 2, spaceBetween: 24 },
+            1024: { slidesPerView: 3, spaceBetween: 32 },
+          },
+        });
+      });
+    </script>
+    <!-- Інтерактивний калькулятор ціни (Price Calculator) -->
+    <section class="calculator-section" id="calculator" aria-labelledby="calculator-title">
+        <div class="container">
+            <h2 class="section-title" id="calculator-title">Дізнайтесь вартість до візиту</h2>
+            <div class="section-subtitle">Оберіть тварину та послугу, щоб швидко дізнатися орієнтовну вартість — без зобов'язань.</div>
+
+            <div class="calculator-wrapper">
+                <div class="calculator-form">
+                    <div class="form-group-title">1. Тип тварини</div>
+                    <div class="options-group">
+                        <button class="option-btn active">Собака</button>
+                        <button class="option-btn">Кіт</button>
+                        <button class="option-btn">Інша тварина</button>
+                    </div>
+
+                    <div class="form-group-title">2. Послуга</div>
+                    <div class="options-group">
+                        <button class="option-btn active">Консультація</button>
+                        <button class="option-btn">Вакцинація</button>
+                        <button class="option-btn">Діагностика</button>
+                        <button class="option-btn">Хірургія</button>
+                    </div>
+
+                    <div class="calculator-note">Не знаєте, яка послуга потрібна? Почніть із консультації. Ветеринар пояснить рекомендовані наступні кроки.</div>
+                    <a href="#" class="link">Перейти до детального калькулятора &rarr;</a>
+                </div>
+
+                <aside class="calculator-summary" aria-label="Приклад розрахунку вартості">
+                    <div class="summary-label">ПРИКЛАД РОЗРАХУНКУ · USD</div>
+                    <h3 class="summary-title">Собака · Консультація</h3>
+                    <p class="summary-price">$45</p>
+                    <div class="summary-details">
+                        <div class="detail-item"><span>Консультація</span><span>$35</span></div>
+                        <div class="detail-item"><span>Початковий огляд</span><span>$10</span></div>
+                    </div>
+                    <a href="#" class="btn btn-primary btn-full">Записатися за цією ціною</a>
+                    <div class="summary-disclaimer">Ціни наведено для прикладу. Остаточну вартість узгоджуємо до лікування; додаткові послуги не включаємо.</div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма запису / CTA Banner -->
+    <section class="appointment-section" aria-labelledby="appointment-title">
+        <div class="container appointment-container">
+            <div class="appointment-info">
+                <h2 class="section-title" id="appointment-title">Зробимо наступний візит трохи простішим.</h2>
+                <div class="appointment-desc">Залиште свої дані та оберіть зручний спосіб зв'язку. Ми допоможемо підібрати час прийому цілодобово.</div>
+                <div class="appointment-note">Менш ніж 1 хвилина. Оплата не потрібна.</div>
+                <div class="appointment-contact">
+                    Для термінової допомоги зателефонуйте +1 (202) 555-0148<br>
+                    Приклад контакту · цілодобово, без вихідних.
+                </div>
+            </div>
+            <form class="appointment-form">
+                <div class="form-field">
+                    <label class="field-label" for="client-name">Ім'я</label>
+                    <input id="client-name" name="name" type="text" placeholder="Ваше ім'я" autocomplete="name">
+                </div>
+                <div class="form-field">
+                    <label class="field-label" for="client-phone">Номер телефону</label>
+                    <input id="client-phone" name="phone" type="tel" placeholder="Введіть номер телефону" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                    <div class="field-label">Зручний месенджер</div>
+                    <div class="radio-group">
+                        <label><input type="radio" name="messenger" checked> Telegram</label>
+                        <label><input type="radio" name="messenger"> Viber</label>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-full">Надіслати запит</button>
+                <div class="form-disclaimer">
+                    Надсилаючи запит, ви погоджуєтеся з Політикою конфіденційності. Запис підтверджується лише після того, як ми зв'яжемося з вами.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Як нас знайти (Location & Map) -->
+    <section class="location-section" id="location" aria-labelledby="location-title">
+        <div class="container location-container">
+            <div class="location-info">
+                <h2 class="section-title" id="location-title">Як нас знайти</h2>
+                <div class="info-group">
+                    <div class="sub-label">ПРИКЛАД АДРЕСИ ТА КОНТАКТНИХ ДАНИХ</div>
+                    <div class="address">вул. Прикладна, 123, Умовне місто</div>
+                    <a href="#" class="link">Маршрут &rarr;</a>
+                </div>
+                <div class="info-group">
+                    <div class="sub-label">Години роботи · приклад</div>
+                    <div class="schedule">Цілодобово, 7 днів на тиждень</div>
+                </div>
+                <div class="info-group">
+                    <div class="phone">+1 (202) 555-0148</div>
+                    <div class="note">У разі термінових питань, будь ласка, перед поїздкою зателефонуйте.</div>
+                </div>
+            </div>
+            <div class="map-wrapper">
+                <div class="map-placeholder">
+                    Місце для карти Google Maps
+                    <div class="note">Приклад розташування · місце для карти</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Підвал сайту (Footer) -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">Лапка допомоги</div>
+                <div class="brand-text">Догляд і спокій для вашого улюбленця</div>
+                <div class="socials">
+                    <a href="#">Telegram</a>
+                    <a href="#">Viber</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+            <nav class="footer-col" aria-label="Навігація у підвалі">
+                <h2 class="col-title">Навігація</h2>
+                <a href="#">Про нас</a>
+                <a href="#">Послуги</a>
+                <a href="#">Калькулятор</a>
+                <a href="#">Контакти</a>
+            </nav>
+            <div class="footer-col">
+                <h2 class="col-title">Популярні послуги</h2>
+                <a href="#">Вакцинація</a>
+                <a href="#">Хірургія</a>
+                <a href="#">Діагностика</a>
+                <a href="#">Консультація</a>
+            </div>
+            <div class="footer-col">
+                <h2 class="col-title">Термінові контакти</h2>
+                <div class="sub-label">ПРИКЛАД КОНТАКТНИХ ДАНИХ</div>
+                <div>вул. Прикладна, 123, Умовне місто</div>
+                <div>+1 (202) 555-0148</div>
+                <div>hello@example.com</div>
+                <div><b>Цілодобово, 7 днів на тиждень</b></div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <div>© 2026 Лапка допомоги</div>
+            <div class="footer-links">
+                <a href="#">Політика конфіденційності</a>
+                <a href="#">Умови користування</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const heroVideo = document.querySelector(".hero-background-video");
+        const heroVideoSource = heroVideo.querySelector("source");
+        const heroVideoMedia = window.matchMedia("(min-width: 801px) and (prefers-reduced-motion: no-preference)");
+
+        function updateHeroVideo() {
+            if (heroVideoMedia.matches) {
+                if (heroVideoSource.getAttribute("src") !== heroVideoSource.dataset.src) {
+                    heroVideoSource.src = heroVideoSource.dataset.src;
+                    heroVideo.load();
+                }
+                return;
+            }
+
+            heroVideo.pause();
+            if (heroVideoSource.hasAttribute("src")) {
+                heroVideoSource.removeAttribute("src");
+                heroVideo.load();
+            }
+        }
+
+        updateHeroVideo();
+        heroVideoMedia.addEventListener("change", updateHeroVideo);
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const typed = new Typed('#typed-text', {
+          strings: [
+            'допомога поруч 24/7',
+            'турбота про кожного улюбленця',
+            'сучасна діагностика та лікування'
+          ],
+          typeSpeed: 50,
+          backSpeed: 30,
+          backDelay: 1500,
+          loop: true
+        });
+      });
+    </script>
+</body>
+</html>
